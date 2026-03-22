@@ -236,4 +236,4 @@ Metadata used for:
 
 ## Purpose of This Document
 
-I created this guide to reinforce my understanding of Azure fundamentals while prepering for the AZ-104. It also demonstates my ongoing learning and commitment to developing practical cloud skills.
+I created this guide to reinforce my understanding of Azure fundamentals while prepering for the AZ-104. It also demonstrates my ongoing learning and commitment to developing practical cloud skills.
